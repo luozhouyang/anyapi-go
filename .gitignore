@@ -1,0 +1,8 @@
+# Local generation inputs and scratch output
+/openapi.json
+/catalog.json
+/generator/ir.json
+/generator/normalized.json
+*.test
+coverage.out
+.DS_Store
