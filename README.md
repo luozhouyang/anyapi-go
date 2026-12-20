@@ -9,6 +9,12 @@ Go SDK for [AnyAPI](https://getanyapi.com): any API, one wallet, USD, no subscri
 - Catalog, ranked search, API description, account, and agent signup helpers
 - Generated code is committed; the upstream `openapi.json` and `catalog.json` are not part of this module
 
+## Documentation
+
+Full documentation: **<https://luozhouyang.com/anyapi-go>**
+
+The docs source lives in the unified [`luozhouyang.com`](https://github.com/luozhouyang/luozhouyang.com/tree/main/src/content/docs/anyapi-go) documentation site, built with [Cloudflare Nimbus](https://nimbus-docs.com).
+
 ```bash
 go get github.com/luozhouyang/anyapi-go@v1.0.0
 ```
